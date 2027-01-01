@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="th" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light" />
+  <meta name="description" content="ประวัติส่วนตัว การศึกษา และกิจกรรม — พิมพ์ลภัส ชื่นชอบ (Phimlaphat Chuenchop)" />
+  <title>พิมพ์ลภัส ชื่นชอบ — Portfolio</title>
+
+  <!-- Favicon & Link Preview Metadata (LINE / Facebook / X / Discord) -->
+  <link rel="icon" type="image/jpeg" href="assets/profile-phimlaphat.jpg?v=2" />
+  <link rel="apple-touch-icon" href="assets/profile-phimlaphat.jpg?v=2" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="th_TH" />
+  <meta property="og:site_name" content="พิมพ์ลภัส ชื่นชอบ — Portfolio" />
+  <meta property="og:title" content="พิมพ์ลภัส ชื่นชอบ — Portfolio" />
+  <meta property="og:description" content="ประวัติส่วนตัว การศึกษา และกิจกรรม — พิมพ์ลภัส ชื่นชอบ (โรงเรียนเตรียมอุดมศึกษาน้อมเกล้า ปทุมธานี)" />
+  <meta property="og:url" content="https://mratommic.github.io/webs/" />
+  <meta property="og:image" content="https://mratommic.github.io/webs/assets/profile-phimlaphat.jpg?v=2" />
+  <meta property="og:image:secure_url" content="https://mratommic.github.io/webs/assets/profile-phimlaphat.jpg?v=2" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1086" />
+  <meta property="og:image:height" content="1448" />
+  <meta property="og:image:alt" content="รูปโปรไฟล์ พิมพ์ลภัส ชื่นชอบ" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="พิมพ์ลภัส ชื่นชอบ — Portfolio" />
+  <meta name="twitter:description" content="ประวัติส่วนตัว การศึกษา และกิจกรรม — พิมพ์ลภัส ชื่นชอบ (โรงเรียนเตรียมอุดมศึกษาน้อมเกล้า ปทุมธานี)" />
+  <meta name="twitter:image" content="https://mratommic.github.io/webs/assets/profile-phimlaphat.jpg?v=2" />
+  <meta name="twitter:image:alt" content="รูปโปรไฟล์ พิมพ์ลภัส ชื่นชอบ" />
+
+  <!-- Flash-free Theme & Language Initialization (Default: Light) -->
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('portfolio-theme');
+        var theme = savedTheme === 'dark' ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', theme);
+        var metaScheme = document.querySelector('meta[name="color-scheme"]');
+        if (metaScheme) metaScheme.content = theme;
+
+        var savedLang = localStorage.getItem('portfolio-lang');
+        if (savedLang === 'en' || savedLang === 'th') {
+          document.documentElement.lang = savedLang;
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Clean Editorial Typography: Anuphan (Thai) + Plus Jakarta Sans (Latin) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css?v=8" />
+</head>
+<body id="top">
+  <a href="#main-content" class="skip-link" data-i18n="a11y.skip">ข้ามไปยังเนื้อหาหลัก</a>
+
+  <!-- Minimal Typographic Header (No fake logo badge, no floating pill dock) -->
+  <header class="site-header" id="site-header">
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="nav-brand-name">พิมพ์ลภัส ชื่นชอบ</a>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="#experience" class="nav-link" data-section="experience" data-i18n="nav.experience">กิจกรรมและการอบรม</a>
+        <a href="#education" class="nav-link" data-section="education" data-i18n="nav.education">การศึกษา</a>
+        <a href="#skills" class="nav-link" data-section="skills" data-i18n="nav.skills">ทักษะ</a>
+        <a href="#contact" class="nav-link" data-section="contact" data-i18n="nav.contact">ติดต่อ</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn" data-lang="th" aria-pressed="true">TH</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="สลับธีมมืดและธีมสว่าง"
+        >
+          <svg class="icon-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5"></circle>
+            <line x1="12" y1="2.5" x2="12" y2="4.5"></line>
+            <line x1="12" y1="19.5" x2="12" y2="21.5"></line>
+            <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+            <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+            <line x1="2.5" y1="12" x2="4.5" y2="12"></line>
+            <line x1="19.5" y1="12" x2="21.5" y2="12"></line>
+            <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+            <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+          </svg>
+        </button>
+
+        <a
+          href=""
+          class="nav-resume-link"
+          target="_blank"
+          rel="noopener"
+          hidden
+        >
+          <span data-i18n="nav.resume">Resume</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+
+        <button
+          type="button"
+          class="icon-btn mobile-only"
+          id="mobile-menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="เปิดเมนู"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="8" x2="20" y2="8"></line>
+            <line x1="4" y1="16" x2="20" y2="16"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <nav class="mobile-nav" id="mobile-nav" hidden aria-label="Mobile Navigation">
+      <div class="container mobile-nav-inner">
+        <a href="#experience" class="mobile-nav-link" data-i18n="nav.experience">กิจกรรมและการอบรม</a>
+        <a href="#education" class="mobile-nav-link" data-i18n="nav.education">การศึกษา</a>
+        <a href="#skills" class="mobile-nav-link" data-i18n="nav.skills">ทักษะ</a>
+        <a href="#contact" class="mobile-nav-link" data-i18n="nav.contact">ติดต่อ</a>
+        <a
+          href=""
+          class="mobile-nav-link mobile-nav-resume"
+          target="_blank"
+          rel="noopener"
+          data-i18n="hero.resumeCta"
+          hidden
+        >ดาวน์โหลด Resume (PDF)</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero: Pure Editorial Composition (Direct on canvas, zero nested boxes) -->
+    <section id="about" class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="hero-eyebrow" id="hero-eyebrow"></p>
+            <h1 class="hero-name" id="hero-name"></h1>
+            <p class="hero-headline" id="hero-headline"></p>
+            <p class="hero-bio" id="hero-bio"></p>
+
+            <div class="hero-actions">
+              <a
+                href=""
+                class="btn btn-primary"
+                id="hero-resume-btn"
+                target="_blank"
+                rel="noopener"
+                hidden
+              >
+                <span data-i18n="hero.resumeCta">ดาวน์โหลด Resume (PDF)</span>
+              </a>
+              <a href="#experience" class="btn btn-primary" id="hero-primary-link">
+                <span data-i18n="hero.workCta">ดูกิจกรรมและการอบรม</span>
+                <span class="link-arrow" aria-hidden="true">→</span>
+              </a>
+              <a href="#education" class="inline-link inline-link-lg">
+                <span data-i18n="nav.education">การศึกษา</span>
+                <span class="link-arrow" aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+
+          <figure class="hero-portrait">
+            <img
+              src="assets/profile-phimlaphat.jpg?v=2"
+              alt="พิมพ์ลภัส ชื่นชอบ"
+              id="hero-photo"
+              width="480"
+              height="600"
+              fetchpriority="high"
+            />
+            <figcaption class="portrait-caption">
+              <span class="portrait-role" id="hero-photo-role"></span>
+              <span class="portrait-loc" id="hero-photo-loc"></span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <dl class="hero-meta-row" id="hero-meta"></dl>
+      </div>
+    </section>
+
+    <!-- Activities & Training: Classic Editorial Ledger -->
+    <section id="experience" class="page-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-left">
+            <h2 class="section-title" data-i18n="sections.experience.title">กิจกรรมและการอบรม</h2>
+            <p class="section-desc" data-i18n="sections.experience.desc"></p>
+          </div>
+        </div>
+
+        <div class="exp-list" id="experience-list"></div>
+      </div>
+    </section>
+
+    <!-- Education: Clean Two-Column Hairline Layout -->
+    <section id="education" class="page-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-left">
+            <h2 class="section-title" data-i18n="sections.education.title">ประวัติการศึกษา</h2>
+            <p class="section-desc" data-i18n="sections.education.desc"></p>
+          </div>
+        </div>
+
+        <div class="edu-columns" id="education-list"></div>
+      </div>
+    </section>
+
+    <!-- Skills: Flat Clean 3-Column Index (No boxed icons, no shadow cards) -->
+    <section id="skills" class="page-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-left">
+            <h2 class="section-title" data-i18n="sections.skills.title">ทักษะและเครื่องมือทำงาน</h2>
+            <p class="section-desc" data-i18n="sections.skills.desc"></p>
+          </div>
+        </div>
+
+        <div class="skills-columns" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- Contact: Quiet, Confident Editorial Closing -->
+    <section id="contact" class="page-section contact-section">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-left">
+            <p class="contact-eyebrow" data-i18n="nav.contact">ติดต่อ</p>
+            <h2 class="contact-headline" id="contact-headline"></h2>
+            <p class="contact-note" id="contact-note"></p>
+          </div>
+
+          <div class="contact-right">
+            <a href="tel:0925437472" class="contact-email-big" id="contact-email-text">092-543-7472</a>
+            <div class="contact-actions">
+              <button type="button" class="btn btn-primary" id="copy-email-btn">
+                <span id="copy-email-label">คัดลอกเบอร์โทร</span>
+              </button>
+              <a href="tel:0925437472" class="inline-link" id="mailto-btn">โทรติดต่อ</a>
+            </div>
+            <div class="contact-meta-links" id="contact-links"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy" id="footer-copy"></p>
+      <a href="#top" class="footer-top" data-i18n="footer.backToTop">กลับขึ้นด้านบน ↑</a>
+    </div>
+  </footer>
+
+  <!-- Accessible Case Study Detail Modal -->
+  <dialog id="case-modal" class="case-modal" closedby="any" aria-labelledby="modal-title">
+    <div class="modal-shell">
+      <div class="modal-header">
+        <div>
+          <p class="modal-eyebrow" id="modal-eyebrow"></p>
+          <h3 class="modal-title" id="modal-title"></h3>
+        </div>
+        <button type="button" class="icon-btn" id="modal-close" aria-label="ปิดหน้าต่าง">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </dialog>
+
+  <script src="js/data.js?v=13"></script>
+  <script src="js/main.js?v=9"></script>
+</body>
+</html>

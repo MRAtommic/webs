@@ -1,0 +1,7 @@
+# Editor & OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local raw source image (optimized copy lives in assets/profile-phimlaphat.jpg)
+ภาพถ่ายนักเรียนหญิงไทยพื้นหลังขาว.png
