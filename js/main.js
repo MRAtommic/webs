@@ -495,22 +495,27 @@
 
   // Scroll-spy & hairline reading progress
   const navLinks = $$(".site-nav .nav-link");
+  const heroSection = document.getElementById("about");
   const sections = navLinks.map((link) => document.getElementById(link.dataset.section)).filter(Boolean);
 
   if ("IntersectionObserver" in window && sections.length) {
     const spy = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            const id = entry.target.id;
-            navLinks.forEach((link) => {
-              link.classList.toggle("is-active", link.dataset.section === id);
-            });
+          if (!entry.isIntersecting) return;
+          const id = entry.target.id;
+          if (id === "about") {
+            navLinks.forEach((link) => link.classList.remove("is-active"));
+            return;
           }
+          navLinks.forEach((link) => {
+            link.classList.toggle("is-active", link.dataset.section === id);
+          });
         });
       },
       { rootMargin: "-22% 0px -60% 0px", threshold: 0 }
     );
+    if (heroSection) spy.observe(heroSection);
     sections.forEach((section) => spy.observe(section));
   }
 
